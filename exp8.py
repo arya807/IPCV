@@ -1,7 +1,7 @@
 import cv2
 import numpy as np
 
-img = cv2.imread('flower.png')
+img = cv2.imread('tower.png')
 hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
 
 lower = np.array([30, 50, 50])

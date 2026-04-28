@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Read the image
-image = cv2.imread('flower.png', cv2.IMREAD_GRAYSCALE)
+image = cv2.imread('tower.png', cv2.IMREAD_GRAYSCALE)
 
 # Function for sampling
 def sampling(img, factor):

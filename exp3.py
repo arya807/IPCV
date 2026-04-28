@@ -2,7 +2,7 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 
-img = cv2.imread('flower.png', 0)
+img = cv2.imread('tower.png', 0)
 
 # Contrast Stretching
 min_val, max_val = np.min(img), np.max(img)

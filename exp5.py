@@ -2,7 +2,7 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 
-img = cv2.imread('flower.png', 0)
+img = cv2.imread('tower.png', 0)
 
 # Gaussian Noise
 gauss = img + np.random.normal(0, 20, img.shape)
